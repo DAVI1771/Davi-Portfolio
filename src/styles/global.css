@@ -1,0 +1,53 @@
+/* =====================
+   CSS RESET & BASE
+   ===================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =====================
+   DESIGN TOKENS
+   ===================== */
+:root {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --accent: #00d4ff;
+  --text-primary: #ffffff;
+  --text-secondary: #888888;
+  --border: #222222;
+  --radius: 8px;
+  --transition: 0.3s ease;
+}
+
+/* =====================
+   UTILITIES
+   ===================== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
