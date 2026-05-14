@@ -1,4 +1,4 @@
-import profilePhoto from '../../assets/profile-photo.svg'
+import profilePhoto from '../../assets/Biruk.png'
 import styles from './About.module.css'
 
 const STATS = [
